@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common -->
+    <string name="common_continue">Continuar</string>
+    <string name="common_cancel">Cancelar</string>
+    <string name="common_main_menu">Menú principal</string>
+
+    <!-- Settings -->
+    <string name="welcome_settings">Ajustes</string>
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_section_look">Apariencia e idioma</string>
+    <string name="settings_section_topics">Temas</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">Adivina la palabra</string>
+    <string name="welcome_tagline">Levántalo. Haz que lo adivinen.</string>
+    <string name="welcome_play">Jugar</string>
+    <string name="welcome_theme">Tema: %1$s</string>
+    <string name="welcome_language">Idioma: %1$s</string>
+    <string name="theme_system">Ajuste del teléfono</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="language_system">Ajuste del teléfono</string>
+
+    <!-- Team setup -->
+    <string name="setup_title">Elige tus equipos</string>
+    <string name="setup_how_many">¿Cuántos equipos?</string>
+    <string name="setup_tap_hint">Toca un equipo para elegir un nombre de tu lista, o el lápiz para escribir uno</string>
+    <string name="setup_team_label">Equipo %1$d</string>
+    <string name="setup_shuffle">Mezclar nombres</string>
+    <string name="setup_dialog_title">Nombre del equipo %1$d</string>
+    <string-array name="team_names">
+        <item>Pandas Rojos</item>
+        <item>Llamas Voladoras</item>
+        <item>Tacos Cósmicos</item>
+        <item>Ninjas Sigilosos</item>
+        <item>Pepinillos Felices</item>
+        <item>Patos del Trueno</item>
+        <item>Wombats Salvajes</item>
+        <item>Anguilas Eléctricas</item>
+        <item>Magos Gruñones</item>
+        <item>Perezosos Turbo</item>
+    </string-array>
+
+    <!-- Topics -->
+    <string name="topics_title">Elige los temas</string>
+    <string name="topics_hint">Toca los temas con los que quieres jugar. Mantén presionado un tema para ver sus detalles.</string>
+    <string name="topics_pick_one">Elige al menos un tema</string>
+    <string name="topics_continue_count">Continuar (%1$d seleccionados)</string>
+    <string name="topic_word_count">%1$d palabras</string>
+    <string name="rounds_title">Rondas por equipo</string>
+    <string name="rounds_all">Cada equipo juega todos los temas elegidos</string>
+    <string name="rounds_some">Cada equipo juega %1$d de %2$d temas</string>
+
+    <!-- Turn intro -->
+    <string name="intro_round">Ronda %1$d de %2$d</string>
+    <string name="intro_is_up">¡es su turno!</string>
+    <string name="intro_your_topic">Tu tema</string>
+    <string name="intro_last_topic">Este es el último tema de tu equipo</string>
+    <string name="intro_one_left">Queda 1 tema después de este</string>
+    <string name="intro_many_left">Quedan %1$d temas después de este</string>
+    <string name="intro_start">Empezar</string>
+    <string name="leave_title">¿Salir de la partida?</string>
+    <string name="leave_message">Se perderán los puntajes.</string>
+    <string name="leave_change_topics">Cambiar temas</string>
+    <string name="leave_keep_playing">Seguir jugando</string>
+
+    <!-- Game -->
+    <string name="game_time_up">¡Se acabó el tiempo!</string>
+    <string name="game_correct_msg">¡Correcto!</string>
+    <string name="game_skipped_msg">¡Pasada!</string>
+    <string name="game_get_ready">¡Prepárate!</string>
+    <string name="game_hold_upright">Sostén el teléfono derecho sobre tu frente</string>
+    <string name="game_paused">En pausa</string>
+    <string name="game_resume">Continuar</string>
+
+    <!-- Results -->
+    <string name="results_revealing_title">Y los resultados son...</string>
+    <string name="results_game_over">Fin del juego</string>
+    <string name="results_winner">¡%1$s gana!</string>
+    <string name="results_tie">¡Es un empate!</string>
+    <string name="results_revealing_sub">Revelando del último al primer lugar</string>
+    <string name="results_final_scores">Puntajes finales</string>
+    <string name="results_rematch">Revancha</string>
+    <string name="results_reveal_next">Revelar siguiente</string>
+    <string name="results_details">Detalles de la partida</string>
+
+    <!-- Match details -->
+    <string name="details_none">No se jugó ningún turno.</string>
+    <string name="details_by_team">Por equipo</string>
+    <string name="details_team_totals">%1$d correctas · %2$d pasadas</string>
+    <string name="details_best_topic">Mejor tema: %1$s (%2$d)</string>
+    <string name="details_comparison">Comparación</string>
+    <string name="details_legend">✓ acertada   ✗ pasada   … se acabó el tiempo</string>
+
+    <!-- Edit topics -->
+    <string name="edit_import">Reemplazar temas</string>
+    <string name="edit_append">Agregar temas</string>
+    <string name="edit_share">Compartir temas</string>
+    <string name="edit_back">Volver</string>
+
+    <!-- Import topics -->
+    <string name="edit_import_confirm_title">¿Reemplazar todos los temas?</string>
+    <string name="edit_import_confirm_message">Se borrarán todos tus temas actuales y se usarán los del archivo.\n\nArchivo: %1$d tema(s), %2$d palabra(s).</string>
+    <string name="edit_import_confirm_button">Reemplazar</string>
+    <string name="edit_import_done">Temas importados</string>
+    <string name="edit_import_error_invalid">Ese archivo no es un archivo de temas válido. Necesita una lista de temas, cada uno con un nombre y una lista de palabras.</string>
+    <string name="edit_import_error_big">Ese archivo es demasiado grande (el límite es 2 MB).</string>
+    <string name="edit_import_error_unreadable">No se pudo leer el archivo.</string>
+
+    <!-- Share topics -->
+    <string name="edit_share_chooser">Compartir temas con</string>
+    <string name="edit_share_error">No se pudieron compartir los temas.</string>
+
+    <!-- Append topics -->
+    <string name="edit_append_confirm_title">¿Agregar estos temas?</string>
+    <string name="edit_append_confirm_message">Se agregarán %1$d tema(s) nuevo(s) y %2$d palabra(s) nueva(s) a tus temas actuales.\n\n%3$d tema(s) existente(s) recibirán palabras extra.</string>
+    <string name="edit_append_confirm_button">Agregar</string>
+    <string name="edit_append_done">Temas agregados</string>
+    <string name="edit_append_nothing_new">El archivo no tiene nada nuevo para agregar.</string>
+
+    <!-- Restore default topics -->
+    <string name="edit_restore_confirm_title">¿Restaurar los temas originales?</string>
+    <string name="edit_restore_confirm_button">Restaurar</string>
+    <string name="edit_restore_done">Temas originales restaurados</string>
+    <string name="edit_restore_already">Ya estás usando los temas originales.</string>
+
+    <!-- Saving -->
+    <string name="edit_save_error">No se pudieron guardar los temas.</string>
+
+    <!-- Edit current topics -->
+    <string name="edit_search_topics">Buscar temas</string>
+    <string name="edit_search_words">Buscar palabras</string>
+    <string name="edit_add_topic">Agregar tema</string>
+    <string name="edit_new_topic_title">Nuevo tema</string>
+    <string name="edit_topic_details">Editar tema</string>
+    <string name="edit_topic_name">Nombre</string>
+    <string name="edit_topic_description">Descripción (opcional)</string>
+    <string name="edit_topic_exists">Ya existe un tema con ese nombre.</string>
+    <string name="edit_topic_empty">Sin palabras (no se usará en las partidas)</string>
+    <string name="edit_no_topics">Todavía no hay temas. Agrega uno para empezar.</string>
+    <string name="edit_no_results">Nada coincide con tu búsqueda.</string>
+    <string name="edit_no_words">Este tema todavía no tiene palabras. Agrega algunas abajo.</string>
+    <string name="edit_new_word">Nueva palabra</string>
+    <string name="edit_add_word">Agregar</string>
+    <string name="edit_word_exists">Esa palabra ya está en la lista.</string>
+    <string name="edit_edit_word">Editar palabra</string>
+    <string name="edit_delete_word">Borrar palabra</string>
+    <string name="edit_delete_topic">Borrar tema</string>
+    <string name="edit_delete_topic_message">¿Borrar el tema %1$s y sus %2$d palabra(s)?</string>
+    <string name="edit_delete">Borrar</string>
+    <string name="edit_clear">Limpiar</string>
+    <string name="common_save">Guardar</string>
+    <string name="game_return_upright">Vuelve a poner el teléfono derecho</string>
+    <!-- Game settings -->
+    <string name="settings_section_sound">Sonido y vibración</string>
+    <string name="settings_sound">Sonido</string>
+    <string name="settings_vibration">Vibración</string>
+    <string name="settings_section_controls">Controles</string>
+    <string name="settings_tilt_up_means">Inclinar el teléfono hacia arriba significa</string>
+    <string name="settings_tilt_down_means">Inclinar hacia abajo significa: %1$s</string>
+    <string name="settings_option_correct">Correcto</string>
+    <string name="settings_option_skip">Pasar</string>
+    <string name="settings_tap_enabled">Tocar los lados de la pantalla</string>
+    <string name="settings_correct_side">Lado de correcto</string>
+    <string name="settings_left">Izquierdo</string>
+    <string name="settings_right">Derecho</string>
+    <!-- Selection and deletion -->
+    <string name="common_select_all">Seleccionar todo</string>
+    <string name="edit_selected_count">%1$d seleccionado(s)</string>
+    <string name="edit_cancel_selection">Cancelar selección</string>
+    <string name="edit_select_hint_topics">Mantén presionado un tema para seleccionar varios</string>
+    <string name="edit_select_hint_words">Mantén presionada una palabra para seleccionar varias</string>
+    <string name="edit_delete_topics_message">¿Borrar %1$d tema(s) y sus %2$d palabra(s)?</string>
+    <string name="edit_word_deleted">Palabra borrada</string>
+    <string name="edit_words_deleted">%1$d palabras borradas</string>
+    <string name="edit_undo">Deshacer</string>
+    <string name="setup_custom_taken">Otro equipo ya tiene ese nombre.</string>
+    <!-- Turn duration -->
+    <string name="settings_turn_duration">Duración del turno</string>
+    <string name="settings_seconds">%1$d s</string>
+
+    <!-- Game circles -->
+    <string name="game_skip_short">Pasar</string>
+    <string name="game_correct_short">Correcto</string>
+
+    <!-- How to play -->
+    <string name="welcome_how_to_play">Cómo jugar</string>
+    <string name="howto_title">Cómo jugar</string>
+    <string name="howto_message">1. Elige de 2 a 4 equipos y los temas con los que quieres jugar.\n\n2. En su turno, cada equipo recibe un tema. Un jugador sostiene el teléfono contra su frente con la pantalla mirando a su equipo.\n\n3. El resto del equipo describe la palabra de la pantalla, sin decirla, hasta que el jugador la adivine.\n\n4. Inclina el teléfono hacia arriba o hacia abajo (o toca los lados de la pantalla) para marcar una palabra como acertada o pasada. Vuelve a poner el teléfono derecho para ver la siguiente palabra. Puedes cambiar qué dirección significa qué en Ajustes.\n\n5. Cuando se acaba el tiempo, juega el siguiente equipo. Después del último turno, se revelan los puntajes.</string>
+    <string name="howto_close">Entendido</string>
+
+    <string name="results_reveal_top_two">Revelar 1.º y 2.º lugar</string>
+    <!-- Team names -->
+    <string name="settings_team_names">Nombres de equipos</string>
+    <string name="teams_hint">Toca un nombre para editarlo. Mantén presionado para seleccionar varios.</string>
+    <string name="teams_count">%1$d nombres</string>
+    <string name="teams_min_note">Se necesitan al menos 4 nombres, así que por ahora no se puede borrar ninguno.</string>
+    <string name="teams_new_name">Nuevo nombre</string>
+    <string name="teams_add">Agregar</string>
+    <string name="teams_exists">Ese nombre ya está en la lista.</string>
+    <string name="teams_edit_title">Editar nombre</string>
+    <string name="teams_delete">Borrar nombre</string>
+    <string name="teams_name_deleted">Nombre borrado</string>
+    <string name="teams_restore_title">¿Restaurar los nombres originales?</string>
+    <string name="teams_restore_message">Se borrarán los nombres que agregaste y se volverá a los que vienen con la app.</string>
+    <string name="teams_restore_button">Restaurar</string>
+    <string name="teams_restore_done">Nombres originales restaurados</string>
+    <string name="teams_restore_already">Ya estás usando los nombres originales.</string>
+    <!-- Share and import team names -->
+    <string name="teams_share">Compartir nombres</string>
+    <string name="teams_import">Reemplazar nombres de equipo</string>
+    <string name="teams_append">Agregar nombres de equipo</string>
+    <string name="teams_import_confirm_title">¿Reemplazar todos los nombres?</string>
+    <string name="teams_import_confirm_message">Se borrarán tus nombres actuales y se usarán los del archivo.\n\nArchivo: %1$d nombre(s).</string>
+    <string name="teams_import_confirm_button">Reemplazar</string>
+    <string name="teams_import_done">Nombres importados</string>
+    <string name="teams_import_error_invalid">Ese archivo no es un archivo de nombres válido. Necesita una lista de nombres.</string>
+    <string name="teams_import_error_few">El archivo necesita al menos 4 nombres distintos.</string>
+    <string name="teams_append_confirm_title">¿Agregar estos nombres?</string>
+    <string name="teams_append_confirm_message">Se agregarán %1$d nombre(s) nuevo(s) a tu lista.</string>
+    <string name="teams_append_confirm_button">Agregar</string>
+    <string name="teams_append_done">Nombres agregados</string>
+    <string name="teams_append_nothing_new">El archivo no tiene nada nuevo para agregar.</string>
+    <string name="teams_share_chooser">Compartir nombres con</string>
+    <string name="teams_share_error">No se pudieron compartir los nombres.</string>
+    <!-- Restore defaults and multi-select -->
+    <string name="settings_section_restore">Restaurar valores originales</string>
+    <string name="settings_restore_topics">Restaurar temas</string>
+    <string name="settings_restore_teams">Restaurar nombres de equipos</string>
+    <string name="teams_names_deleted">%1$d nombres borrados</string>
+    <string name="teams_keep_min">Deben quedar al menos 4 nombres en la lista.</string>
+    <string name="settings_tilt_enabled">Inclinar el teléfono</string>
+    <string name="settings_controls_note">Siempre queda activada al menos una forma de responder.</string>
+    <string name="welcome_exit">Salir</string>
+    <string name="settings_turn_duration_button">Duración del turno: %1$s</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_language_title">Idioma</string>
+    <string name="teams_import_button">Importar nombres</string>
+    <string name="topics_import_button">Importar temas</string>
+    <string name="welcome_exit_confirm_title">¿Salir de la app?</string>
+    <string name="welcome_exit_confirm_message">La aplicación se cerrará.</string>
+    <string name="edit_description_label">Descripción</string>
+    <string name="setup_save_name">Guardar nombre</string>
+    <string name="setup_change_once">Cambiar solo una vez</string>
+    <string name="setup_edit_label">Nombre del equipo</string>
+    <string name="common_close">Cerrar</string>
+    <string name="rounds_fewer">Menos rondas</string>
+    <string name="rounds_more">Más rondas</string>
+    <string name="teams_delete_many">Borrar nombres</string>
+    <string name="teams_delete_confirm_message">¿Borrar el nombre %1$s?</string>
+    <string name="teams_delete_many_confirm_message">¿Borrar %1$d nombres?</string>
+    <string name="edit_delete_words">Borrar palabras</string>
+    <string name="edit_delete_words_message">¿Borrar %1$d palabra(s)?</string>
+    <!-- Color themes -->
+    <string name="settings_color_theme_title">Colores</string>
+    <string name="settings_color_theme_button">Colores: %1$s</string>
+    <string name="color_theme_default">Azul (predeterminado)</string>
+    <string name="color_theme_green">Verde</string>
+    <string name="color_theme_lavender">Lavanda</string>
+    <string name="color_theme_strawberry">Frutilla</string>
+    <string name="color_theme_dynamic">Colores del fondo de pantalla</string>
+
+    <!-- Undo for topics -->
+    <string name="edit_topic_deleted">Tema borrado</string>
+    <string name="edit_topics_deleted">%1$d temas borrados</string>
+    <string name="topics_empty">No se encontraron temas. Verifica que los archivos de palabras (words-es.json...) existan en la carpeta assets y sean válidos.</string>
+    <string name="edit_restore_confirm_message">Se borrarán todos los temas que importaste o agregaste y se volverá a los que vienen con la app, en el idioma actual.</string>
+</resources>

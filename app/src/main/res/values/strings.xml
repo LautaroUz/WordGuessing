@@ -1,0 +1,270 @@
+<resources>
+    <string name="app_name">WordGuessing</string>
+
+    <!-- Common -->
+    <string name="common_continue">Continue</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_main_menu">Main menu</string>
+
+    <!-- Settings -->
+    <string name="welcome_settings">Settings</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_look">Appearance and language</string>
+    <string name="settings_section_topics">Topics</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">Word Guessing</string>
+    <string name="welcome_tagline">Hold it up. Get them to guess it.</string>
+    <string name="welcome_play">Play</string>
+    <string name="welcome_theme">Theme: %1$s</string>
+    <string name="welcome_language">Language: %1$s</string>
+    <string name="theme_system">Phone setting</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="language_system">Phone setting</string>
+
+    <!-- Team setup -->
+    <string name="setup_title">Choose your teams</string>
+    <string name="setup_how_many">How many teams?</string>
+    <string name="setup_tap_hint">Tap a team to pick a name from your list, or the pencil to type one</string>
+    <string name="setup_team_label">Team %1$d</string>
+    <string name="setup_shuffle">Shuffle names</string>
+    <string name="setup_dialog_title">Name for Team %1$d</string>
+    <string-array name="team_names">
+        <item>Red Pandas</item>
+        <item>Flying Llamas</item>
+        <item>Cosmic Tacos</item>
+        <item>Sneaky Ninjas</item>
+        <item>Happy Pickles</item>
+        <item>Thunder Ducks</item>
+        <item>Wild Wombats</item>
+        <item>Electric Eels</item>
+        <item>Grumpy Wizards</item>
+        <item>Turbo Sloths</item>
+    </string-array>
+
+    <!-- Topics -->
+    <string name="topics_title">Choose your topics</string>
+    <string name="topics_hint">Tap the topics you want to play with. Hold a topic for details.</string>
+    <string name="topics_pick_one">Pick at least one topic</string>
+    <string name="topics_continue_count">Continue (%1$d selected)</string>
+    <string name="topic_word_count">%1$d words</string>
+    <string name="rounds_title">Rounds per team</string>
+    <string name="rounds_all">Every team plays all selected topics</string>
+    <string name="rounds_some">Each team plays %1$d of %2$d topics</string>
+
+    <!-- Turn intro -->
+    <string name="intro_round">Round %1$d of %2$d</string>
+    <string name="intro_is_up">is up!</string>
+    <string name="intro_your_topic">Your topic</string>
+    <string name="intro_last_topic">This is your team\'s last topic</string>
+    <string name="intro_one_left">1 topic left after this one</string>
+    <string name="intro_many_left">%1$d topics left after this one</string>
+    <string name="intro_start">Start</string>
+    <string name="leave_title">Leave the game?</string>
+    <string name="leave_message">The scores will be lost.</string>
+    <string name="leave_change_topics">Change topics</string>
+    <string name="leave_keep_playing">Keep playing</string>
+
+    <!-- Game -->
+    <string name="game_time_up">Time\'s up!</string>
+    <string name="game_correct_msg">Correct!</string>
+    <string name="game_skipped_msg">Skipped!</string>
+    <string name="game_get_ready">Get ready!</string>
+    <string name="game_hold_upright">Hold the phone upright on your forehead</string>
+    <string name="game_paused">Paused</string>
+    <string name="game_resume">Resume</string>
+
+    <!-- Results -->
+    <string name="results_revealing_title">And the results are...</string>
+    <string name="results_game_over">Game over</string>
+    <string name="results_winner">%1$s wins!</string>
+    <string name="results_tie">It\'s a tie!</string>
+    <string name="results_revealing_sub">Revealing from last place to first</string>
+    <string name="results_final_scores">Final scores</string>
+    <string name="results_rematch">Rematch</string>
+    <string name="results_reveal_next">Reveal next</string>
+    <string name="results_details">Match details</string>
+
+    <!-- Match details -->
+    <string name="details_none">No turns were played.</string>
+    <string name="details_by_team">By team</string>
+    <string name="details_team_totals">%1$d correct · %2$d skipped</string>
+    <string name="details_best_topic">Best topic: %1$s (%2$d)</string>
+    <string name="details_comparison">Comparison</string>
+    <string name="details_legend">✓ guessed   ✗ skipped   … time ran out</string>
+
+    <!-- Edit topics -->
+    <string name="edit_import">Replace topics</string>
+    <string name="edit_append">Add topics</string>
+    <string name="edit_share">Share topics</string>
+    <string name="edit_back">Back</string>
+
+    <!-- Import topics -->
+    <string name="edit_import_confirm_title">Replace all topics?</string>
+    <string name="edit_import_confirm_message">This will delete all your current topics and use the ones in the file instead.\n\nFile: %1$d topic(s), %2$d word(s).</string>
+    <string name="edit_import_confirm_button">Replace</string>
+    <string name="edit_import_done">Topics imported</string>
+    <string name="edit_import_error_invalid">That file isn\'t a valid topics file. It needs a list of topics, each with a name and a list of words.</string>
+    <string name="edit_import_error_big">That file is too big (the limit is 2 MB).</string>
+    <string name="edit_import_error_unreadable">The file couldn\'t be read.</string>
+
+    <!-- Share topics -->
+    <string name="edit_share_chooser">Share topics with</string>
+    <string name="edit_share_error">The topics couldn\'t be shared.</string>
+
+    <!-- Append topics -->
+    <string name="edit_append_confirm_title">Add these topics?</string>
+    <string name="edit_append_confirm_message">This will add %1$d new topic(s) and %2$d new word(s) to your current topics.\n\n%3$d existing topic(s) will get extra words.</string>
+    <string name="edit_append_confirm_button">Add</string>
+    <string name="edit_append_done">Topics added</string>
+    <string name="edit_append_nothing_new">The file has nothing new to add.</string>
+
+    <!-- Restore default topics -->
+    <string name="edit_restore_confirm_title">Restore default topics?</string>
+    <string name="edit_restore_confirm_button">Restore</string>
+    <string name="edit_restore_done">Default topics restored</string>
+    <string name="edit_restore_already">You\'re already using the default topics.</string>
+
+    <!-- Saving -->
+    <string name="edit_save_error">The topics couldn\'t be saved.</string>
+
+    <!-- Edit current topics -->
+    <string name="edit_search_topics">Search topics</string>
+    <string name="edit_search_words">Search words</string>
+    <string name="edit_add_topic">Add topic</string>
+    <string name="edit_new_topic_title">New topic</string>
+    <string name="edit_topic_details">Edit topic</string>
+    <string name="edit_topic_name">Name</string>
+    <string name="edit_topic_description">Description (optional)</string>
+    <string name="edit_topic_exists">A topic with that name already exists.</string>
+    <string name="edit_topic_empty">No words (won\'t be used in games)</string>
+    <string name="edit_no_topics">No topics yet. Add one to get started.</string>
+    <string name="edit_no_results">Nothing matches your search.</string>
+    <string name="edit_no_words">This topic has no words yet. Add some below.</string>
+    <string name="edit_new_word">New word</string>
+    <string name="edit_add_word">Add</string>
+    <string name="edit_word_exists">That word is already in the list.</string>
+    <string name="edit_edit_word">Edit word</string>
+    <string name="edit_delete_word">Delete word</string>
+    <string name="edit_delete_topic">Delete topic</string>
+    <string name="edit_delete_topic_message">Delete the topic %1$s and its %2$d word(s)?</string>
+    <string name="edit_delete">Delete</string>
+    <string name="edit_clear">Clear</string>
+    <string name="common_save">Save</string>
+    <string name="game_return_upright">Bring the phone back upright</string>
+    <!-- Game settings -->
+    <string name="settings_section_sound">Sound and vibration</string>
+    <string name="settings_sound">Sound</string>
+    <string name="settings_vibration">Vibration</string>
+    <string name="settings_section_controls">Controls</string>
+    <string name="settings_tilt_up_means">Tilting the phone up means</string>
+    <string name="settings_tilt_down_means">Tilting down means: %1$s</string>
+    <string name="settings_option_correct">Correct</string>
+    <string name="settings_option_skip">Skip</string>
+    <string name="settings_tap_enabled">Tap the screen sides</string>
+    <string name="settings_correct_side">Correct side</string>
+    <string name="settings_left">Left</string>
+    <string name="settings_right">Right</string>
+    <!-- Selection and deletion -->
+    <string name="common_select_all">Select all</string>
+    <string name="edit_selected_count">%1$d selected</string>
+    <string name="edit_cancel_selection">Cancel selection</string>
+    <string name="edit_select_hint_topics">Long-press a topic to select several</string>
+    <string name="edit_select_hint_words">Long-press a word to select several</string>
+    <string name="edit_delete_topics_message">Delete %1$d topic(s) and their %2$d word(s)?</string>
+    <string name="edit_word_deleted">Word deleted</string>
+    <string name="edit_words_deleted">%1$d words deleted</string>
+    <string name="edit_undo">Undo</string>
+    <string name="setup_custom_taken">Another team already has that name.</string>
+    <!-- Turn duration -->
+    <string name="settings_turn_duration">Turn duration</string>
+    <string name="settings_seconds">%1$d s</string>
+
+    <!-- Game circles -->
+    <string name="game_skip_short">Skip</string>
+    <string name="game_correct_short">Correct</string>
+
+    <!-- How to play -->
+    <string name="welcome_how_to_play">How to play</string>
+    <string name="howto_title">How to play</string>
+    <string name="howto_message">1. Choose 2 to 4 teams and the topics you want to play with.\n\n2. On its turn, a team gets a topic. One player holds the phone against their forehead with the screen facing their team.\n\n3. The rest of the team describes the word on the screen, without saying it, until the player guesses it.\n\n4. Tilt the phone up or down (or tap the sides of the screen) to mark a word as guessed or skipped. Bring the phone back upright to see the next word. You can change which direction means what in Settings.\n\n5. When the time runs out, the next team plays. After the last turn, the scores are revealed.</string>
+    <string name="howto_close">Got it</string>
+
+    <string name="results_reveal_top_two">Reveal 1st and 2nd place</string>
+    <!-- Team names -->
+    <string name="settings_team_names">Team names</string>
+    <string name="teams_hint">Tap a name to edit it. Long-press to select several.</string>
+    <string name="teams_count">%1$d names</string>
+    <string name="teams_min_note">At least 4 names are needed, so none can be deleted right now.</string>
+    <string name="teams_new_name">New name</string>
+    <string name="teams_add">Add</string>
+    <string name="teams_exists">That name is already in the list.</string>
+    <string name="teams_edit_title">Edit name</string>
+    <string name="teams_delete">Delete name</string>
+    <string name="teams_name_deleted">Name deleted</string>
+    <string name="teams_restore_title">Restore default names?</string>
+    <string name="teams_restore_message">This will delete the names you added and go back to the ones included with the app.</string>
+    <string name="teams_restore_button">Restore</string>
+    <string name="teams_restore_done">Default names restored</string>
+    <string name="teams_restore_already">You\'re already using the default names.</string>
+    <!-- Share and import team names -->
+    <string name="teams_share">Share names</string>
+    <string name="teams_import">Replace team names</string>
+    <string name="teams_append">Add team names</string>
+    <string name="teams_import_confirm_title">Replace all names?</string>
+    <string name="teams_import_confirm_message">This will delete your current names and use the ones in the file instead.\n\nFile: %1$d name(s).</string>
+    <string name="teams_import_confirm_button">Replace</string>
+    <string name="teams_import_done">Names imported</string>
+    <string name="teams_import_error_invalid">That file isn\'t a valid names file. It needs a list of names.</string>
+    <string name="teams_import_error_few">The file needs at least 4 different names.</string>
+    <string name="teams_append_confirm_title">Add these names?</string>
+    <string name="teams_append_confirm_message">%1$d new name(s) will be added to your list.</string>
+    <string name="teams_append_confirm_button">Add</string>
+    <string name="teams_append_done">Names added</string>
+    <string name="teams_append_nothing_new">The file has nothing new to add.</string>
+    <string name="teams_share_chooser">Share names with</string>
+    <string name="teams_share_error">The names couldn\'t be shared.</string>
+    <!-- Restore defaults and multi-select -->
+    <string name="settings_section_restore">Restore defaults</string>
+    <string name="settings_restore_topics">Restore Topics</string>
+    <string name="settings_restore_teams">Restore Team Names</string>
+    <string name="teams_names_deleted">%1$d names deleted</string>
+    <string name="teams_keep_min">At least 4 names must stay in the list.</string>
+    <string name="settings_tilt_enabled">Tilt the phone</string>
+    <string name="settings_controls_note">At least one way of answering always stays on.</string>
+    <string name="welcome_exit">Exit</string>
+    <string name="settings_turn_duration_button">Turn duration: %1$s</string>
+    <string name="settings_theme_title">Theme</string>
+    <string name="settings_language_title">Language</string>
+    <string name="teams_import_button">Import names</string>
+    <string name="topics_import_button">Import topics</string>
+    <string name="welcome_exit_confirm_title">Exit the app?</string>
+    <string name="welcome_exit_confirm_message">The app will close.</string>
+    <string name="edit_description_label">Description</string>
+    <string name="setup_save_name">Save name</string>
+    <string name="setup_change_once">Change once</string>
+    <string name="setup_edit_label">Team name</string>
+    <string name="common_close">Close</string>
+    <string name="rounds_fewer">Fewer rounds</string>
+    <string name="rounds_more">More rounds</string>
+    <string name="teams_delete_many">Delete names</string>
+    <string name="teams_delete_confirm_message">Delete the name %1$s?</string>
+    <string name="teams_delete_many_confirm_message">Delete %1$d names?</string>
+    <string name="edit_delete_words">Delete words</string>
+    <string name="edit_delete_words_message">Delete %1$d word(s)?</string>
+    <!-- Color themes -->
+    <string name="settings_color_theme_title">Colors</string>
+    <string name="settings_color_theme_button">Colors: %1$s</string>
+    <string name="color_theme_default">Blue (default)</string>
+    <string name="color_theme_green">Green</string>
+    <string name="color_theme_lavender">Lavender</string>
+    <string name="color_theme_strawberry">Strawberry</string>
+    <string name="color_theme_dynamic">Wallpaper colors</string>
+
+    <!-- Undo for topics -->
+    <string name="edit_topic_deleted">Topic deleted</string>
+    <string name="edit_topics_deleted">%1$d topics deleted</string>
+    <string name="topics_empty">No topics found. Check that the word files (words-en.json...) exist in the assets folder and are valid.</string>
+    <string name="edit_restore_confirm_message">This will delete all the topics you imported or added and go back to the ones included with the app, in the current language.</string>
+</resources>
