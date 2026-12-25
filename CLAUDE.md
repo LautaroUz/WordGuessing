@@ -14,9 +14,12 @@ Single-module Android app (`:app`), Kotlin and Jetpack Compose with Material 3, 
 ./gradlew assembleDebug          # build the debug APK
 ./gradlew installDebug           # install on a connected device or emulator
 ./gradlew lintDebug
+./gradlew assembleRelease        # release APK in app/build/outputs/apk/release/
 ```
 
 - `adb` is not on `PATH`; the SDK location is `sdk.dir` in `local.properties`.
+- Release signing reads `keystore.properties` in the project root (git-ignored; keys `storeFile`, `storePassword`, `keyAlias`, `keyPassword`; a relative `storeFile` is resolved from the root). Without it the release APK is unsigned. Never commit the keystore or passwords.
+- The `applicationId` (`com.lautarouz.wordguessing`) differs from the `namespace` and packages (`com.example.wordguessing`).
 - There are no tests and no test dependencies; verify changes with `assembleDebug`.
 
 ## Architecture
