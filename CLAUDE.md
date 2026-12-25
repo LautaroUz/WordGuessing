@@ -13,16 +13,11 @@ Single-module Android app (`:app`), Kotlin and Jetpack Compose with Material 3, 
 ```bash
 ./gradlew assembleDebug          # build the debug APK
 ./gradlew installDebug           # install on a connected device or emulator
-./gradlew testDebugUnitTest      # JVM unit tests
-./gradlew testDebugUnitTest --tests 'com.example.wordguessing.ExampleUnitTest.addition_isCorrect'   # one test
-./gradlew connectedDebugAndroidTest   # instrumented tests (needs a device)
-./gradlew connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.example.wordguessing.ExampleInstrumentedTest
 ./gradlew lintDebug
 ```
 
-- `lintDebug` currently fails on one existing error (`app_name` has no Spanish translation), plus warnings.
 - `adb` is not on `PATH`; the SDK location is `sdk.dir` in `local.properties`.
-- Only the Android Studio template tests exist so far.
+- There are no tests and no test dependencies; verify changes with `assembleDebug`.
 
 ## Architecture
 
@@ -34,7 +29,7 @@ All paths below are under `app/src/main/java/com/example/wordguessing/`.
 - `state` (`GameUiState`): the match. Teams, each team's shuffled topic order, turn number, history. `currentTurn` is derived from `turnNumber`.
 - `play` (`PlayState`): the turn in progress. The timer loop covers a "Get ready!" countdown that also waits for the phone to be upright, pause/resume, and a feedback message after each answer; the turn clock only runs outside all of these. A tilt answer also waits for the phone to return upright before the next word.
 
-Turn length comes from `GameSettings.turnSeconds` (set in Settings, default 60). The `TURN_SECONDS` constant is only a fallback default, so changing it does not shorten turns in the app.
+Turn length comes from `GameSettings.turnSeconds` (set in Settings, default 60).
 
 **Orientation.** Every screen is portrait except the game screen, which forces landscape and restores portrait on dispose. The manifest's `configChanges` keeps the activity from being recreated on rotation. Changing language does call `recreate()`.
 

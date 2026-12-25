@@ -13,6 +13,7 @@
 .externalNativeBuild
 .cxx
 local.properties
+Remaining things.md
 
 # Kotlin compiler cache
 /.kotlin

@@ -6,17 +6,17 @@ import androidx.annotation.StringRes
 import com.example.wordguessing.R
 
 /** Light, dark, or follow the phone. */
-enum class ThemeMode(@StringRes val labelRes: Int) {
+enum class ThemeMode(@param:StringRes val labelRes: Int) {
     SYSTEM(R.string.theme_system),
     LIGHT(R.string.theme_light),
-    DARK(R.string.theme_dark);
+    DARK(R.string.theme_dark)
 }
 
 /**
  * The color palette. Every one has a Light and a Dark version, which are defined in
  * ui/theme/Palettes.kt. To add a palette, add it here (with its label string) and there.
  */
-enum class ColorTheme(@StringRes val labelRes: Int) {
+enum class ColorTheme(@param:StringRes val labelRes: Int) {
     DEFAULT(R.string.color_theme_default),
     GREEN(R.string.color_theme_green),
     LAVENDER(R.string.color_theme_lavender),

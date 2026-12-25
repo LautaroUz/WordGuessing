@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">WordGuessing</string>
+    <string name="app_name" translatable="false">WordGuessing</string>
 
     <!-- Common -->
     <string name="common_continue">Continue</string>

@@ -20,6 +20,9 @@ object GamePalette {
     /** Background of the "Time's up!" screen. */
     val timeUp = Color(0xFFEF6C00)
 
+    /** The text on these screens: timer, word, messages and half-disc labels. */
+    val text = Color.White
+
     /** The Skip and Correct half discs. */
     val skip = Color(0xFFC62828)
     val correct = Color(0xFF2E7D32)

@@ -12,9 +12,6 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
-/** Length of one turn. Lower it (e.g. to 10) while testing. */
-const val TURN_SECONDS = 10
-
 /** How long the "Correct!" / "Skipped!" feedback stays on screen (timer paused). */
 const val FEEDBACK_MS = 800L
 
@@ -88,7 +85,7 @@ enum class Feedback { CORRECT, SKIPPED }
 data class PlayState(
     val status: TurnStatus = TurnStatus.NOT_STARTED,
     val word: String = "",
-    val secondsLeft: Int = TURN_SECONDS,
+    val secondsLeft: Int = 0,
     // Not null while the "Correct!" / "Skipped!" message is showing. The timer is paused then.
     val feedback: Feedback? = null,
     // True during the "Get ready!" phase: the countdown, and then the wait at 0 until the phone
@@ -155,7 +152,7 @@ class GameViewModel : ViewModel() {
     }
 
     /** Called by the game screen when it opens. Does nothing if the turn was already started. */
-    fun startTurn(turnSeconds: Int = TURN_SECONDS) {
+    fun startTurn(turnSeconds: Int) {
         if (_play.value.status != TurnStatus.NOT_STARTED) return
         val topic = _state.value.currentTurn?.topic ?: return
 

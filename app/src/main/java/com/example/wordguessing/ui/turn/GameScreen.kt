@@ -85,6 +85,7 @@ private val CorrectFlashColor = GamePalette.correctFlash
 private val ReadyColor = GamePalette.ready
 private val PauseColor = GamePalette.pause
 private val TimeUpColor = GamePalette.timeUp
+private val TextColor = GamePalette.text
 /** Seconds left at which the beeps start. */
 private const val TICK_FROM_SECONDS = 5
 
@@ -254,7 +255,7 @@ fun GameScreen(
                 ) {
                     LowTimeColor
                 } else {
-                    Color.White
+                    TextColor
                 }
             )
             Box(
@@ -270,7 +271,7 @@ fun GameScreen(
                             text = stringResource(R.string.game_get_ready),
                             style = MaterialTheme.typography.headlineMedium,
                             fontWeight = FontWeight.Bold,
-                            color = Color.White
+                            color = TextColor
                         )
                     }
                     FitText(
@@ -281,7 +282,7 @@ fun GameScreen(
                         Text(
                             text = stringResource(R.string.game_hold_upright),
                             style = MaterialTheme.typography.titleMedium,
-                            color = Color.White,
+                            color = TextColor,
                             textAlign = TextAlign.Center
                         )
                     }
@@ -289,7 +290,7 @@ fun GameScreen(
                         Text(
                             text = stringResource(R.string.game_return_upright),
                             style = MaterialTheme.typography.titleMedium,
-                            color = Color.White,
+                            color = TextColor,
                             textAlign = TextAlign.Center
                         )
                     }
@@ -316,7 +317,7 @@ fun GameScreen(
                         text = stringResource(R.string.game_paused),
                         style = MaterialTheme.typography.displaySmall,
                         fontWeight = FontWeight.ExtraBold,
-                        color = Color.White
+                        color = TextColor
                     )
                     Spacer(Modifier.height(16.dp))
                     // Fixed colors, like the rest of the game screen.
@@ -391,7 +392,7 @@ private fun TouchZone(
             ) {
                 Text(
                     text = side.label,
-                    color = Color.White,
+                    color = TextColor,
                     fontWeight = FontWeight.Bold,
                     fontSize = 18.sp,
                     maxLines = 1,
@@ -447,7 +448,7 @@ private fun FitText(
         fontSize = fontSize,
         lineHeight = fontSize * 1.1f,
         fontWeight = FontWeight.ExtraBold,
-        color = Color.White,
+        color = TextColor,
         textAlign = TextAlign.Center,
         onTextLayout = { result ->
             val tooBig = result.didOverflowHeight ||
